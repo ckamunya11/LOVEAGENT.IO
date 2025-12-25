@@ -1,0 +1,21 @@
+{
+  "name": "@lovecube/console",
+  "version": "1.0.0",
+  "description": "Admin console and god-mode interface",
+  "scripts": {
+    "dev": "next dev -p 3005",
+    "build": "next build",
+    "start": "next start -p 3005"
+  },
+  "dependencies": {
+    "next": "^14.0.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "recharts": "^2.10.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "@types/react": "^18.2.45",
+    "typescript": "^5.3.3"
+  }
+}
