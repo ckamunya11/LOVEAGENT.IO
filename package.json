@@ -1,0 +1,31 @@
+{
+  "name": "loveagent-io",
+  "version": "1.0.0",
+  "description": "All knowing IT, developer, integrator, estimator agent for all environments",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "website/*",
+    "infra/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "docker:up": "docker-compose -f cloud/docker/docker-compose.world.yml up -d",
+    "docker:down": "docker-compose -f cloud/docker/docker-compose.world.yml down"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0",
+    "prettier": "^3.1.1",
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.6"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
